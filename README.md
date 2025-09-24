@@ -30,16 +30,21 @@ Included is a suite of unit tests that should verify the correctness of the solu
 We do not expect there to be a test for every possible combination of poker hands but you are welcome to add additional test
 cases as long as you do not remove or modify any of those provided. 
 
-The tests can be run by executing `./gradlew test` (Mac/Linux) from the project's root directory.
+The tests can be run by executing `./gradlew test` (Mac/Linux) or gradlew.bat test (Windows) on the command-line from the project's root directory.
 
 ## Guidelines
 The game can be implemented using any combination of the following languages: 
-- Java 
+- Java
+- JavaScript
 - Kotlin
 - Groovy 
 
 You are welcome to add any 3rd party libraries/frameworks. If you choose Kotlin or Groovy, you'll need to modify the 
 build file to support compilation of these languages. It is recommended you use at least JDK version 8.
+
+If you choose JavaScript, you'll need to re-implement the skeleton code and tests in this repository. You will also need to include clear instructions for how to build/run the tests e.g.
+
+>execute `npm install` followed by `npm run test` in the project root
 
 The goal is to pass the test suite. If there isn't a test for a particular case, e.g. an invalid string being passed to the `PokerHand` constructor, you may ignore it.
 
@@ -49,6 +54,6 @@ The goal is to pass the test suite. If there isn't a test for a particular case,
 - When you are happy that your solution is complete, add your eCurrency contact as a collaborator to this repo, so we can access. 
 
 ## Evaluation
-While it would be preferable to get a completed solution i.e. which passes all of the included test cases, 
+While we would ideally like to receive a completed solution i.e. which passes all of the included test cases, 
 we're more interested in the quality of the solution rather than completeness. In other words, a high quality solution with some minor emissions 
 will receive more credit than a complete, but low-quality solution.
